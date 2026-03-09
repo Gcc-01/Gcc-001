@@ -41,5 +41,6 @@
 🤝 Always open to connecting with anyone interested in cybersecurity, software delivery, or AI+DevOps!
 
 ---
+![beauty_1674388234524](https://github.com/user-attachments/assets/f732d2c4-404f-48eb-8805-637e0b36bdb2)
 
 
