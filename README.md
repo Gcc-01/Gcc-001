@@ -42,10 +42,4 @@
 
 ---
 
-### 📊 GitHub Stats (Optional)
 
-*(Replace `Gcc-001` below with your actual GitHub username)*
-
-![Guo Chenhui's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical)
